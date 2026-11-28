@@ -85,41 +85,72 @@ Utilizando IA e machine learning, o sistema **Índice** monta correlações entr
 
 ## Metodologia
 
-O projeto utiliza **Scrum**, com sprints de três semanas e cerimônias formalizadas na Wiki do repositório (Team Agreements, Team Roles, Sprint Documentation). A Sprint 1 está em andamento, com foco na definição de processo, papéis e capacidade da equipe antes da entrega técnica.
+O projeto foi desenvolvido com a metodologia Scrum, em sprints de três semanas, por uma equipe de sete integrantes: um Product Owner (PO), um Scrum Master (SM) e cinco desenvolvedores. As responsabilidades de cada papel, os acordos de trabalho e os registros das sprints foram documentados na Wiki do repositório, nas seções Team Roles, Team Agreements e Sprint Documentation.
+
+**Organização do trabalho:** as responsabilidades dos Developers, PO e SM foram definidas na documentação do projeto. Uma tarefa só podia ser iniciada após o cumprimento dos critérios de Definition of Ready (DoR) e deveria ser selecionada da coluna "Ready for Sprint", respeitando a priorização definida pelo PO. Cada integrante trabalhava em uma tarefa por vez, e as atividades de code review tinham prioridade sobre a seleção de novas tarefas. Quando havia alguma dependência que impedia o andamento de uma atividade, ela era sinalizada na coluna "Blocked".
+
+**Cerimônias:** a equipe realizou Sprint Planning, Daily, Sprint Review e Retrospectiva. As reuniões diárias ocorriam em três momentos semanais: uma presencial e duas escritas, de forma assíncrona. A participação e a conduta dos integrantes seguiam o Acordo de Time, que estabelecia um sistema de pontuação para infrações e a aplicação progressiva de consequências.
+
+**Rastreabilidade e qualidade:** as atividades eram registradas por meio de issues e Pull Requests (PRs) no GitHub. Os títulos seguiam um padrão que identificava o número da issue relacionada, como `feat(#57)` e `fix(#109)`, enquanto as labels `enhancement` e `bug` eram utilizadas para classificar as demandas. Todo código precisava passar por um Pull Request, com revisão e aprovação antes do merge. Ao final de cada sprint, também era criado um PR de encerramento nos repositórios, como o registro "Fim da sprint 3".
+
+**Gestão da capacidade:** antes do início de cada sprint, os integrantes registravam a quantidade de horas semanais disponíveis para as atividades do projeto, considerando os compromissos fora do horário das aulas da Fatec. Na Sprint 1, por exemplo, a disponibilidade total registrada pela equipe foi de 183 horas. Essas informações eram utilizadas para definir o volume de atividades previsto para cada sprint.
 
 ---
 
 ## Contribuições Individuais
 
-Atuo como **Scrum Master** neste projeto. Nesta Sprint 1, minha atuação está concentrada exclusivamente na condução do processo ágil — estruturação de cerimônias, papéis, regras de convivência do time e acompanhamento de impedimentos —, sem contribuição técnica de código neste momento.
+Atuei como **Scrum Master** da equipe Pragma ao longo do 6º semestre, no desenvolvimento do projeto Índice ([repositórios da organização](https://github.com/Pragma-Co)). Minha contribuição esteve concentrada na condução do processo ágil — estruturação de cerimônias, papéis, regras de convivência do time e acompanhamento de impedimentos —, sem contribuição de código como autor. Também atuei como revisor de código, com **6 Pull Requests revisados e aprovados** nos repositórios de backend e frontend.
 
 ---
 
 <details>
 <summary><b>Estruturação de Papéis e Processo (Team Roles)</b></summary>
 
-Documentei e formalizei as responsabilidades de cada papel do time na Wiki do projeto: Developers, PO (Product Owner) e SM (Scrum Master). Defini as regras de fluxo de trabalho dos desenvolvedores, como só iniciar uma tarefa com o DoR completo, priorizar cards da coluna "Ready for Sprint" conforme o PO, trabalhar em uma tarefa por vez, priorizar code review antes de puxar nova tarefa, e mover para "Blocked" em caso de dependência. Defini também o papel do PO, com o acionamento de cancelamento e replanejamento de Sprint caso um card do Goal fique bloqueado e não possa ser entregue, além do meu próprio papel de SM, focado no acompanhamento de impedimentos nas tarefas da sprint atual e das próximas, atuando como ponto de apoio para garantir que o produto avance conforme o esperado. Levantei e registrei a capacidade do time (Team Capacity) para a Sprint 1, consolidando as horas semanais dedicadas ao projeto por cada membro fora do horário de Fatec, totalizando 183h de capacidade para a sprint.
+Documentei e formalizei as responsabilidades de cada papel do time na Wiki do projeto: Developers, PO (Product Owner) e SM (Scrum Master). Defini as regras de fluxo de trabalho dos desenvolvedores, como só iniciar uma tarefa com o DoR completo, priorizar cards da coluna "Ready for Sprint" conforme o PO, trabalhar em uma tarefa por vez, priorizar code review antes de puxar nova tarefa, e mover para "Blocked" em caso de dependência. Defini também o papel do PO, com o acionamento de cancelamento e replanejamento de Sprint caso um card do Goal fique bloqueado e não possa ser entregue, além do meu próprio papel de SM, focado no acompanhamento de impedimentos nas tarefas da sprint atual e das próximas, atuando como ponto de apoio para garantir que o produto avançasse conforme o esperado. Levantei e registrei a capacidade do time (Team Capacity) para a Sprint 1, consolidando as horas semanais dedicadas ao projeto por cada membro fora do horário de Fatec, totalizando 183h de capacidade para a sprint.
 
 </details>
 
 <details>
 <summary><b>Definição de Acordos de Time (Team Agreements)</b></summary>
 
-Criei o documento de Acordo de Time, estabelecendo regras de conduta, responsabilidades e consequências para o não cumprimento de obrigações durante as Sprints, com a entrega obrigatória de tarefas como pilar central do projeto. Estruturei um sistema de pontuação por infrações em cerimônias (ausência em daily presencial ou online, Sprint Planning, Sprint Review e Retrospectiva), com pontos que resetam a cada Sprint, além dos respectivos limites e consequências (advertência verbal, advertência formal com plano de recuperação, e desligamento do grupo por quebra do acordo). Defini também a cadência de dailies do time: uma daily presencial semanal e duas dailies escritas e assíncronas, das quais sou responsável por abrir a cerimônia às 8h e encerrar às 23h59, além do processo de assembleia para casos extraordinários não previstos nas regras. Fico responsável pelo registro da pontuação do time em planilha/software compartilhado, com prazo de 24h após o fim de cada cerimônia para atualização da documentação.
+Criei o documento de Acordo de Time, estabelecendo regras de conduta, responsabilidades e consequências para o não cumprimento de obrigações durante as Sprints, com a entrega obrigatória de tarefas como pilar central do projeto. Estruturei um sistema de pontuação por infrações em cerimônias (ausência em daily presencial ou online, Sprint Planning, Sprint Review e Retrospectiva), com pontos que resetam a cada Sprint, além dos respectivos limites e consequências (advertência verbal, advertência formal com plano de recuperação, e desligamento do grupo por quebra do acordo). Defini também a cadência de dailies do time: uma daily presencial semanal e duas dailies escritas e assíncronas, das quais fui responsável por abrir a cerimônia às 8h e encerrar às 23h59, além do processo de assembleia para casos extraordinários não previstos nas regras. Fiquei responsável pelo registro da pontuação do time em planilha/software compartilhado, com prazo de 24h após o fim de cada cerimônia para atualização da documentação.
+
+</details>
+
+<details>
+<summary><b>Condução das Cerimônias e Gestão da Sprint</b></summary>
+
+Conduzi as cerimônias de Sprint Planning, Daily, Sprint Review e Retrospectiva, documentei o Sprint Backlog e acompanhei o burndown ao longo das Sprints do projeto.
 
 </details>
 
 <details>
 <summary><b>Acompanhamento de Impedimentos</b></summary>
 
-Atuação como ponto de apoio do time para identificação e remoção de impedimentos nas tarefas da sprint atual e das próximas sprints, com foco em garantir que o desenvolvimento do produto avance sem bloqueios prolongados.
+Atuei como ponto de apoio do time para identificação e remoção de impedimentos nas tarefas da sprint atual e das próximas sprints, com foco em garantir que o desenvolvimento do produto avançasse sem bloqueios prolongados.
 
 </details>
 
 <details>
-<summary><b>Contribuições Futuras (TODO)</b></summary>
+<summary><b>Code Review</b></summary>
 
-Como o projeto ainda está em andamento, novas contribuições estão previstas para as próximas sprints, com destaque para a documentação do Sprint Backlog, condução formal das cerimônias de Planning, Review e Retrospectiva, e acompanhamento do burndown das próximas sprints.
+Embora não tenha contribuído com código como autor, atuei como revisor nos dois repositórios do projeto, com **6 Pull Requests revisados e aprovados** entre setembro e novembro, acompanhando a evolução do produto.
+
+**Frontend ([frontend-indice](https://github.com/Pragma-Co/frontend-indice))**
+
+| PR | Título | Autor |
+|---|---|---|
+| [#3](https://github.com/Pragma-Co/frontend-indice/pull/3) | feat(#9): implement the document upload interface | ahlesk |
+| [#28](https://github.com/Pragma-Co/frontend-indice/pull/28) | feat(#67): replace actions menu with new revision button | LuizHRFerreira |
+| [#54](https://github.com/Pragma-Co/frontend-indice/pull/54) | Fim da sprint 3 🏁 | DaviSFS21 |
+
+**Backend ([backend-indice](https://github.com/Pragma-Co/backend-indice))**
+
+| PR | Título | Autor |
+|---|---|---|
+| [#28](https://github.com/Pragma-Co/backend-indice/pull/28) | feat(#57): endpoint of personal data | BispoJPM |
+| [#31](https://github.com/Pragma-Co/backend-indice/pull/31) | feat(#54): create model and seed | augustopiatto |
+| [#55](https://github.com/Pragma-Co/backend-indice/pull/55) | Fim da sprint 3 🏁 | DaviSFS21 |
 
 </details>
 
