@@ -99,8 +99,7 @@ O projeto foi desenvolvido com a metodologia Scrum, em sprints de três semanas,
 
 ## Contribuições Individuais
 
-Atuei como **Scrum Master** da equipe Pragma ao longo do 6º semestre, no desenvolvimento do projeto Índice. Minha contribuição esteve concentrada na condução do processo ágil — estruturação de cerimônias, papéis, regras de convivência do time e acompanhamento de impedimentos —, sem contribuição de código como autor. Também atuei como revisor de código, com **6 Pull Requests revisados e aprovados** nos repositórios de backend e frontend.
-
+Atuei como **Scrum Master** da equipe Pragma durante o 6º semestre, no desenvolvimento do projeto Índice. Minha atuação envolveu a organização das cerimônias Scrum, a definição dos papéis e acordos de trabalho, além do acompanhamento das atividades e dos impedimentos da equipe. Não participei da implementação do código como desenvolvedor, mas também contribuí com a revisão de código, realizando a análise e aprovação de **6 Pull Requests** nos repositórios de backend e frontend.
 ---
 
 <details>
