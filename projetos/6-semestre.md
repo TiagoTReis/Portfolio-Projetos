@@ -99,7 +99,7 @@ O projeto foi desenvolvido com a metodologia Scrum, em sprints de três semanas,
 
 ## Contribuições Individuais
 
-Atuei como **Scrum Master** da equipe Pragma ao longo do 6º semestre, no desenvolvimento do projeto Índice ([repositórios da organização](https://github.com/Pragma-Co)). Minha contribuição esteve concentrada na condução do processo ágil — estruturação de cerimônias, papéis, regras de convivência do time e acompanhamento de impedimentos —, sem contribuição de código como autor. Também atuei como revisor de código, com **6 Pull Requests revisados e aprovados** nos repositórios de backend e frontend.
+Atuei como **Scrum Master** da equipe Pragma ao longo do 6º semestre, no desenvolvimento do projeto Índice. Minha contribuição esteve concentrada na condução do processo ágil — estruturação de cerimônias, papéis, regras de convivência do time e acompanhamento de impedimentos —, sem contribuição de código como autor. Também atuei como revisor de código, com **6 Pull Requests revisados e aprovados** nos repositórios de backend e frontend.
 
 ---
 
@@ -226,8 +226,8 @@ Disponível para o perfil **Gestor**, organiza as solicitações em três abas:
 
 ### Tela de Colaboradores
 
-Disponível para o perfil **Gestor**, apresenta os autores vinculados à sua área e permite editar seus respectivos cadastros.
----
+<p>Disponível para o perfil Gestor, apresenta os autores vinculados à sua área e permite editar seus respectivos cadastros.</p>
+
 
 ## Aprendizados Efetivos
 
