@@ -101,32 +101,75 @@ Como o projeto ainda está em andamento, novas contribuições estão previstas 
 
 ## Funcionamento
 
-> O projeto ainda está em desenvolvimento. As descrições abaixo refletem o que foi planejado pelo time. Imagens e vídeos serão adicionados futuramente, pois muitas telas ainda sofrerão alterações.
+A plataforma **Índice** possui três níveis de acesso, que determinam as funcionalidades disponíveis para cada perfil de usuário:
 
-### Tela Inicial e Pesquisa
+- **Admin:** responsável pela administração geral da plataforma.
+- **Gestor:** responsável pela gestão dos documentos e colaboradores de sua área.
+- **Autor:** responsável pelo envio e gerenciamento dos documentos que produz.
 
-A tela inicial conta com um campo de pesquisa aberto e filtros simples. Abaixo do campo de busca, é exibido o histórico das últimas mudanças realizadas pelo usuário logado no sistema — geralmente relacionadas ao upload de documentos.
+As seções a seguir apresentam as telas da plataforma, suas funcionalidades e os respectivos perfis de acesso.
 
-### Fluxo de Upload de Documentos
+### Tela de Início (Pesquisa Simples)
 
-O upload de documentos é realizado em **três passos**:
+Disponível para os perfis **Gestor** e **Autor**, permite pesquisar documentos por data, área, tipo de documento e termo de busca. Para o perfil Autor, também apresenta atalhos para o envio de arquivos e a consulta dos documentos enviados.
 
-1. **Passo 1**: Upload de um ou mais documentos;
-2. **Passo 2**: Preenchimento das informações a respeito dos documentos;
-3. **Passo 3**: Revisão das informações para conferência antes da conclusão.
+### Fluxo de Upload
 
-### Listagens de Documentos
+Disponível para o perfil **Autor**, permite enviar documentos nos formatos PDF, DOCX, JPEG e PNG. Após o envio, a IA sugere a disciplina, o tipo de documento e as áreas relacionadas ao arquivo. O usuário deve informar os seguintes dados:
 
-A **tela de listagem de documentos do usuário** exibe todos os documentos que o próprio usuário fez upload, enquanto a **tela de listagem de documentos do sistema** exibe todos os documentos disponíveis no sistema.
+- Projeto associado;
+- Título;
+- Descrição;
+- Nível de confidencialidade do documento: público, confidencial ou sigiloso.
 
-### Detalhes e Permissões
+A definição da confidencialidade determina como o acesso ao documento será configurado. Para documentos **confidenciais**, o autor pode selecionar grupos de acesso que poderão visualizá-los. Nos documentos **sigilosos**, é necessário selecionar usuários específicos da base. O usuário também pode revisar e alterar as sugestões feitas pela IA antes de concluir o cadastro.
 
-Ao tentar acessar o detalhe de um documento (em qualquer uma das telas de listagem), a visualização só é exibida caso o usuário tenha permissão de acesso. Caso tenha, ele pode visualizar as imagens e também clicar no botão "Nova Revisão", onde poderá anexar novos documentos para gerar uma nova revisão daquele documento.
+### Tela de Resultados
 
-### Telas Administrativas
+Disponível para os perfis **Gestor** e **Autor**, reúne filtros por tipo de documento, área, disciplina, status, data de emissão e termo de busca. Quando a pesquisa utiliza um termo, a plataforma apresenta um resumo gerado por IA com base nos resultados encontrados e nos termos pesquisados.
 
-A **tela de controle de permissões**, acessível apenas por usuários com permissão adequada, permite permitir ou negar a visualização de um usuário a um documento que foi previamente solicitado. Já a **tela de controle de usuários** permite controlar a área do usuário, bem como ativar ou inativar usuários.
+A exibição dos documentos considera as permissões do usuário logado, respeitando os níveis de confidencialidade público, confidencial e sigiloso. Nessa tela, também é possível:
 
+- Favoritar documentos, que passam a ser exibidos na tela de Favoritos;
+- Solicitar uma nova revisão do documento.
+
+### Tela de Detalhes do Documento
+
+Disponível para os perfis **Gestor** e **Autor**, apresenta as informações do documento, sua imagem e outros documentos relacionados ao mesmo projeto, disciplina ou área. Também permite consultar o histórico de versões e solicitar uma nova revisão.
+
+Como medida de proteção dos documentos, a plataforma bloqueia a captura de tela, o download e o compartilhamento. O acesso aos detalhes também depende das permissões do usuário, considerando seu grupo de acesso e sua área de atuação. Quando não possui permissão para visualizar um documento, o usuário pode solicitar acesso ao gestor responsável. O pedido fica disponível na tela de Revisões.
+
+### Tela de Favoritos
+
+Disponível para os perfis **Gestor** e **Autor**, reúne os documentos que o usuário marcou como favoritos na tela de Resultados.
+
+### Tela de Documentos
+
+Disponível para o perfil **Autor**, apresenta a relação de documentos enviados pelo próprio usuário por meio do fluxo de upload.
+
+### Notificações
+
+Disponível para os perfis **Gestor** e **Autor**, fica localizada na barra de navegação e apresenta atualizações relacionadas aos documentos aos quais o usuário tem acesso. Entre elas estão notificações de novas revisões, solicitações de acesso e aprovações. Ao selecionar uma notificação, o usuário é direcionado ao documento correspondente.
+
+### Tela de Perfil
+
+Disponível para os perfis **Gestor** e **Autor**, apresenta os dados da conta do usuário e oferece as seguintes opções:
+
+- Alterar nome, sobrenome e e-mail;
+- Solicitar a exclusão da conta;
+- Consultar o histórico de termos de adesão.
+
+### Tela de Revisões
+
+Disponível para o perfil **Gestor**, organiza as solicitações em três abas:
+
+1. **Revisões técnicas pendentes:** apresenta os documentos da área sob responsabilidade do gestor que aguardam aprovação de uma alteração no arquivo.
+2. **Pedidos de acesso a documentos restritos:** reúne as solicitações de acesso feitas por usuários do perfil Autor aos documentos da área do gestor.
+3. **Histórico:** registra as alterações realizadas nas duas outras abas.
+
+### Tela de Colaboradores
+
+Disponível para o perfil **Gestor**, apresenta os autores vinculados à sua área e permite editar seus respectivos cadastros.
 ---
 
 ## Aprendizados Efetivos
@@ -143,13 +186,13 @@ A atuação como Scrum Master no projeto **Índice** tem proporcionado experiên
     </tr>
    <tr>
     <td>Scrum (papel de Scrum Master)</td>
-    <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
+    <td>★★★★★</td>
+    <td>Sei fazer com autonomia</td>
    </tr>
    <tr>
     <td>Condução de Cerimônias Ágeis</td>
-    <td>★★★★☆</td>
-    <td>Sei fazer com ajuda</td>
+    <td>★★★★★</td>
+    <td>Sei fazer com autonomia</td>
    </tr>
    <tr>
     <td>Jira (gestão de board e fluxo)</td>
