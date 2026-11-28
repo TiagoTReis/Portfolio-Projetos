@@ -53,8 +53,34 @@ Utilizando IA e machine learning, o sistema **Índice** monta correlações entr
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black" />
 </p>
 
-**Vue 3 (TypeScript)** é o framework web utilizado para construir o frontend da plataforma, com foco na interatividade das telas de pesquisa, listagens e visualização de documentos. **Vite** é a ferramenta de build e servidor de desenvolvimento utilizada no frontend, proporcionando maior velocidade no desenvolvimento e no carregamento da aplicação. **Vitest** é o framework de testes utilizado no frontend para garantir a qualidade dos componentes e da lógica da interface. **Django** é o framework web em Python utilizado no backend para desenvolvimento da API, responsável pela lógica de negócio, autenticação, controle de permissões e gerenciamento dos documentos. **Pytest** é o framework de testes utilizado no backend para validação das regras de negócio e dos endpoints da API. **PostgreSQL** é o banco de dados relacional utilizado para armazenar os dados estruturados da plataforma, como usuários, permissões e metadados dos documentos. **MongoDB** é o banco de dados NoSQL utilizado para armazenar os documentos e conteúdos não estruturados, apoiando a busca e a correlação feita pela IA. **Docker** é a plataforma de containerização utilizada para padronizar o ambiente de desenvolvimento e facilitar o deploy da aplicação. **Figma** é a ferramenta de design utilizada para prototipação e validação da interface com o cliente. **Git** é o sistema de controle de versionamento distribuído utilizado para gerenciar o código-fonte do projeto, permitindo rastreamento de alterações, trabalho em paralelo por meio de branches e colaboração eficiente entre os membros da equipe. **GitHub** é a plataforma de hospedagem de repositórios Git utilizada para armazenar o código-fonte do projeto, gerenciar issues, pull requests, revisões de código e a documentação do projeto na Wiki. **Jira** é a ferramenta de gestão ágil utilizada para o quadro Scrum, rastreamento de tarefas, colunas de fluxo (Ready for Sprint, Blocked, Done) e definição de prioridades pelo PO. **Swagger** é a documentação interativa da API, facilitando o entendimento e teste dos endpoints.
+### Tecnologias e Ferramentas Utilizadas
 
+**Frontend**
+- **Vue 3 (TypeScript):** Framework web utilizado para construir o frontend da plataforma, com foco na interatividade das telas de pesquisa, listagens e visualização de documentos.
+- **Vite:** Ferramenta de build e servidor de desenvolvimento utilizada no frontend, proporcionando maior velocidade no desenvolvimento e no carregamento da aplicação.
+- **Vitest:** Framework de testes utilizado no frontend para garantir a qualidade dos componentes e da lógica da interface.
+
+**Backend**
+- **Django:** Framework web em Python utilizado no backend para desenvolvimento da API, responsável pela lógica de negócio, autenticação, controle de permissões e gerenciamento dos documentos.
+- **Pytest:** Framework de testes utilizado no backend para validação das regras de negócio e dos endpoints da API.
+- **Swagger:** Documentação interativa da API, facilitando o entendimento e o teste dos endpoints.
+
+**Bancos de Dados**
+- **PostgreSQL:** Banco de dados relacional utilizado para armazenar os dados estruturados da plataforma, como usuários, permissões e metadados dos documentos.
+- **MongoDB:** Banco de dados NoSQL utilizado para armazenar os documentos e conteúdos não estruturados, apoiando a busca e a correlação feita pela IA.
+
+**Infraestrutura**
+- **Docker:** Plataforma de containerização utilizada para padronizar o ambiente de desenvolvimento e facilitar o deploy da aplicação.
+
+**Design e Prototipação**
+- **Figma:** Ferramenta de design utilizada para prototipação e validação da interface com o cliente.
+
+**Versionamento e Colaboração**
+- **Git:** Sistema de controle de versionamento distribuído utilizado para gerenciar o código-fonte do projeto, permitindo rastreamento de alterações, trabalho em paralelo por meio de branches e colaboração entre os membros da equipe.
+- **GitHub:** Plataforma de hospedagem de repositórios Git utilizada para armazenar o código-fonte do projeto, gerenciar issues, pull requests, revisões de código e a documentação do projeto na Wiki.
+
+**Gestão Ágil**
+- **Jira:** Ferramenta de gestão ágil utilizada para o quadro Scrum, rastreamento de tarefas, colunas de fluxo (Ready for Sprint, Blocked, Done) e definição de prioridades pelo PO.
 ---
 
 ## Metodologia
